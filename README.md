@@ -11,12 +11,14 @@ I build web products and FiveM game servers, and the process that ships and prot
 **What I built.** A path from branch to production that can be checked and undone:
 
 ```mermaid
-flowchart LR
-  A[Branch] --> B[Local secret check] --> C[Pull request] --> D[CI and gitleaks]
-  D -->|green| E[Merge by a validator] --> F[Agent on the server]
-  F -->|checks origin and CI| G[Apply]
-  G --> H{Healthy?}
-  H -->|no| I[Roll back and alert]
+flowchart TD
+  A["Branch and local secret check"] --> B["Pull request"]
+  B --> C["CI and gitleaks"]
+  C -->|green| D["Merge by a validator"]
+  D --> E["Server agent checks origin and CI"]
+  E --> F["Apply and check health"]
+  F -->|healthy| G["Keep"]
+  F -->|failed| H["Roll back and alert"]
 ```
 
 **What I learned.** The first origin check trusted commit titles, which anyone can write. I replaced it with the pull request record and tests for the attacks that used to pass. A full case study is being prepared.
@@ -25,7 +27,7 @@ flowchart LR
 | Project | What I did | Stack |
 | --- | --- | --- |
 | [aiprospera.com.br](https://aiprospera.com.br/) | Rebuilt as a services site: 81 automated tests, CI, security headers and known npm vulnerabilities brought from 6 to 0 | Next.js, TypeScript, Vercel |
-| Security review of my repositories | Scanned the full Git history of 38 repositories with gitleaks, classified the findings and enabled protections | gitleaks, GitHub API |
+| Security review of my repositories and one team repository | Scanned the full Git history of 37 of my repositories and one team repository with gitleaks, classified the findings and enabled protections in mine | gitleaks, GitHub API |
 | Web store and API (private) | CI with lint, types and tests, and a guard that stops simulated payments in production | Next.js, Supabase |
 | NPC voice system (private) | Pre-generated speech, 3D audio and captions inside a live FiveM server | Lua, FiveM |
 | Personal finance app (private) | Multi-user, with access enforced by Row Level Security | Next.js, Postgres |
