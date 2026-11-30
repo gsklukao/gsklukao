@@ -34,37 +34,17 @@ Serviços prestados pela [AiProspera](https://aiprospera.com.br/).
   <a href="https://aiprospera.com.br/discord"><img src="assets/discord.svg" width="49%" alt="Discord: integração de logs e auditoria, com parceiro"></a>
 </p>
 
-<img src="assets/t-seguranca.svg" width="100%" alt="Casos técnicos: causa raiz e solução">
+<img src="assets/t-seguranca.svg" width="100%" alt="Segurança da Informação: análise, correção e monitoramento">
 
-**Autenticação: chave criptográfica embutida no código** · `CWE-321`
-- **Causa raiz:** fallback de segredo JWT estático, que permitia a forja de tokens na ausência da variável de ambiente.
-- **Solução:** remoção do fallback, validação de robustez da chave e inicialização *fail-secure*.
-- **Validação:** prova de conceito aceita antes da correção e rejeitada com HTTP 401 depois.
-
-**Cadeia de entrega: verificação insuficiente de autenticidade** · `CWE-345`
-- **Causa raiz:** controle de origem baseado em metadado de commit, controlável pelo autor.
-- **Solução:** proveniência verificada pelo registro do pull request, CI obrigatório e liberação excepcional por SHA completo.
-- **Validação:** 23 casos de teste em ambiente simulado, com 4 vetores de bypass bloqueados.
-
-**Gestão de segredos: credenciais em código-fonte** · `CWE-540`
-- **Causa raiz:** ausência de controle preventivo no fluxo de versionamento.
-- **Solução:** secret scanning no histórico completo, triagem dos achados e verificação contínua no CI com gitleaks.
-- **Validação:** 38 repositórios analisados, com teste positivo por segredo sintético.
-
-**Cadeia de suprimentos: componentes vulneráveis** · `CWE-1395`
-- **Causa raiz:** framework e dependências desatualizados em aplicação exposta.
-- **Solução:** atualização controlada, redução de dependências e auditoria automatizada no CI.
-- **Validação:** de 6 pacotes vulneráveis, 1 crítico, para nenhum conhecido, com 81 testes automatizados.
-
-**Aplicação web: política de segurança de conteúdo permissiva** · `CWE-693`
-- **Causa raiz:** CSP com `unsafe-eval` e origens externas amplas.
-- **Solução:** remoção de `unsafe-eval` em produção, origens restritas e `frame-ancestors 'none'`.
-- **Validação:** política verificada por teste automatizado e em produção.
-
-**Disponibilidade: exaustão de memória em servidor de produção**
-- **Causa raiz:** capacidade insuficiente, com paginação intensa; rede descartada por evidência.
-- **Solução:** mitigação por redução controlada de carga, com registro de decisão e critério de retorno.
-- **Validação:** métricas pós-mudança em acompanhamento.
+| Serviço | Análise | Correção | Monitoramento |
+| :--- | :--- | :--- | :--- |
+| **Gestão de segredos**<br>Credenciais em código-fonte<br>`CWE-540` | Varredura do código e do histórico de versões | Remoção, revogação e externalização de credenciais | Secret scanning contínuo no CI |
+| **Gestão de credenciais e recursos**<br>Ciclo de vida e superfície de ataque | Inventário de chaves, bancos, domínios e integrações | Revogação e desativação do que não está em uso | Revisão periódica do inventário |
+| **Autenticação e autorização**<br>Chaves e controle de acesso<br>`CWE-321` | Revisão de tokens, sessões e permissões | Chaves fortes, *fail-secure* e menor privilégio | Testes de regressão de segurança |
+| **Gestão de vulnerabilidades**<br>Componentes de terceiros<br>`CWE-1395` | SCA e triagem por severidade e exposição | Atualização controlada, com build e testes | Alertas de dependências e auditoria no CI |
+| **Cadeia de entrega**<br>Integridade e proveniência<br>`CWE-345` | Avaliação do fluxo de versionamento e deploy | Pull request, validação de origem e rollback | Registro de mudanças e alertas de desvio |
+| **Segurança de aplicações web**<br>Mecanismos de proteção<br>`CWE-693` | Revisão de CSP, cabeçalhos e validação server-side | Restrição de origens e ajuste de políticas | Testes automatizados de configuração |
+| **Disponibilidade**<br>Capacidade e continuidade | Métricas, logs e análise de causa raiz | Ajuste de capacidade e redução de carga | Detecção de falhas e notificação |
 
 <img src="assets/t-conhecimento.svg" width="100%" alt="Stack técnica">
 
