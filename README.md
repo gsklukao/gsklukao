@@ -19,6 +19,7 @@ Serviços prestados pela [AiProspera](https://aiprospera.com.br/).
 | **DevSecOps** | Secret scanning, SCA, gates de CI/CD, verificação de proveniência, rollback automatizado |
 | **Gestão de vulnerabilidades** | Identificação, triagem por severidade, remediação e validação da correção |
 | **Controle de acesso** | Menor privilégio, segregação por função, Row Level Security, gestão de segredos |
+| **Testes de intrusão** | Pentest com escopo por allowlist, reconhecimento em ondas, evidência com hash e relatório com CWE e CVSS |
 | **Resposta a incidentes** | Coleta de evidências, análise de causa raiz (RCA), mitigação e postmortem |
 | **Infraestrutura** | Windows Server, Active Directory, Linux, redes, VPS, CDN e DNS |
 | **Governança técnica** | Versionamento, gestão de mudanças, registro de decisões (ADR) e runbooks |
@@ -44,17 +45,18 @@ Serviços prestados pela [AiProspera](https://aiprospera.com.br/).
 | **Gestão de vulnerabilidades**<br>Componentes de terceiros<br>`CWE-1395` | SCA e triagem por severidade e exposição | Atualização controlada, com build e testes | Alertas de dependências e auditoria no CI |
 | **Cadeia de entrega**<br>Integridade e proveniência<br>`CWE-345` | Avaliação do fluxo de versionamento e deploy | Pull request, validação de origem e rollback | Registro de mudanças e alertas de desvio |
 | **Segurança de aplicações web**<br>Mecanismos de proteção<br>`CWE-693` | Revisão de CSP, cabeçalhos e validação server-side | Restrição de origens e ajuste de políticas | Testes automatizados de configuração |
+| **Teste de intrusão**<br>Pentest de aplicações<br>`OWASP WSTG` | Reconhecimento, enumeração e testes dentro do escopo autorizado | Relatório com prova de conceito, CWE e CVSS por achado | Reteste após a correção |
 | **Disponibilidade**<br>Capacidade e continuidade | Métricas, logs e análise de causa raiz | Ajuste de capacidade e redução de carga | Detecção de falhas e notificação |
 
 <img src="assets/t-conhecimento.svg" width="100%" alt="Stack técnica">
 
 | Domínio | Tecnologias |
 | :--- | :--- |
-| **Segurança** | gitleaks, Dependabot, npm audit, GitHub Rulesets, CSP, JWT, RLS |
-| **Infraestrutura** | Windows Server, Active Directory, Linux, Cloudflare, Vercel |
-| **Desenvolvimento** | TypeScript, React, Next.js, Node.js, Python, Lua |
-| **Dados** | PostgreSQL, Supabase, MySQL |
-| **Automação e CI/CD** | GitHub Actions, PowerShell, n8n |
+| **Segurança** | gitleaks, CodeQL, Dependabot, npm audit, GitHub Rulesets, CSP, JWT, RLS |
+| **Infraestrutura** | Windows Server, Active Directory, Linux (Ubuntu, systemd), Tailscale, Cloudflare, Vercel |
+| **Desenvolvimento** | TypeScript, React, Next.js, Node.js, Python, Lua, Bash |
+| **Dados** | PostgreSQL, Supabase, MySQL, MariaDB |
+| **Automação e CI/CD** | GitHub Actions, PowerShell, ShellCheck, n8n, Telegram Bot API |
 | **Plataforma de jogos** | FiveM, Qbox, MRI, ox_lib |
 
 <img src="assets/t-trabalhos.svg" width="100%" alt="Projetos">
@@ -63,9 +65,12 @@ Serviços prestados pela [AiProspera](https://aiprospera.com.br/).
 | :--- | :--- | :--- |
 | **[AiProspera](https://aiprospera.com.br/)** | Aplicação Next.js com CI, testes automatizados e política de segurança de conteúdo | Público |
 | **[TECNO Ti](https://tecnoti.aiprospera.com.br/)** | Site institucional para empresa de TI e segurança da informação | Público |
+| **[FiveM no Linux](https://github.com/gsklukao/fivem-linux)** | Guia reproduzível de servidor FiveM em Linux: instalação, hardening, systemd, painel de administração, Qbox e MariaDB, com CI e registro de laboratório de cada erro e correção | Público |
+| **Hunter** | Metodologia e ferramental de pentest: escopo por allowlist, reconhecimento em ondas, evidência com SHA-256, achado convertido em issue com CWE e CVSS, CodeQL e secret scanning no CI | Privado |
 | **Pipeline de entrega FiveM** | Pull request, CI, verificação de proveniência, deploy por agente e rollback automatizado | Privado |
 | **Loja e API** | Next.js e Supabase, com bloqueio de pagamento simulado em produção | Privado |
-| **Sistema de voz para NPC** | Áudio 3D, sincronização e legendas em Lua | Privado |
+| **Recursos FiveM em Lua** | Voz de NPC com áudio 3D e legendas, tela de carregamento, suporte com tópico automático no Discord e relógio único do servidor | Privado |
+| **Monitoramento de integrações** | Bot operacional e monitor de saúde com alerta por mudança de estado (WhatsApp via Evolution API, Telegram e Shopee), sem segredos versionados | Privado |
 
 <sub>Desenvolvimento assistido por IA, com definição de requisitos, aprovação das mudanças e operação sob minha responsabilidade.</sub>
 
@@ -76,6 +81,6 @@ Serviços prestados pela [AiProspera](https://aiprospera.com.br/).
 <details>
 <summary>English</summary>
 
-Technology professional working in **application security, DevSecOps, infrastructure and secure development**: root cause analysis, vulnerability remediation, control automation and production operations. Services provided through AiProspera.
+Technology professional working in **application security, penetration testing, DevSecOps, infrastructure and secure development**: root cause analysis, vulnerability remediation, control automation and production operations. Services provided through AiProspera.
 
 </details>
