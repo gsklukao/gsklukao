@@ -11,7 +11,7 @@ Profissional de tecnologia com atuação em **segurança de aplicações (AppSec
 
 Serviços prestados pela [AiProspera](https://aiprospera.com.br/).
 
-**53 repositórios** (5 públicos) · aplicações web, recursos FiveM, automações, ferramental de pentest e infraestrutura.
+**53 repositórios**, quase todos privados: aplicações web, recursos FiveM, automações, ferramental de pentest e infraestrutura. **[Veja a vitrine com os casos documentados →](https://github.com/gsklukao/portfolio)**
 
 <img src="assets/t-habilidades.svg" width="100%" alt="Competências">
 
@@ -65,21 +65,16 @@ Serviços prestados pela [AiProspera](https://aiprospera.com.br/).
 
 <img src="assets/t-trabalhos.svg" width="100%" alt="Projetos">
 
-| Projeto | Escopo técnico | Acesso |
+O código dos projetos abaixo é privado (clientes, produção ou produtos não lançados). A **[vitrine](https://github.com/gsklukao/portfolio)** descreve cada um: problema, arquitetura, controles de segurança e status real, com os clientes anonimizados.
+
+| Área | Destaques | Caso |
 | :--- | :--- | :--- |
-| **[AiProspera](https://aiprospera.com.br/)** | Aplicação Next.js com CI, testes automatizados e política de segurança de conteúdo | Público |
-| **[TECNO Ti](https://tecnoti.aiprospera.com.br/)** | Site institucional para empresa de TI e segurança da informação | Público |
-| **[FiveM no Linux](https://github.com/gsklukao/fivem-linux)** | Guia reproduzível de servidor FiveM em Linux: instalação, hardening, systemd, painel de administração, Qbox, MariaDB e RAG local, com CI e registro de laboratório de cada erro e correção | Público |
-| **[cuchi_computer (fork mantido)](https://github.com/gsklukao/cuchi_computer)** | Fork de recurso FiveM de código aberto: validação server-side de dados da interface, senhas com bcrypt, limite de tentativas, localização pt-BR e integração Qbox/ox_lib, sob GPL-3.0 | Público |
-| **[AiProspera Financeiro](https://gsklukao.github.io/aiprospera-financeiro/)** | Landing page de consultoria financeira em React 19, TypeScript e Vite, com SEO por página, ESLint e deploy por GitHub Actions no GitHub Pages | Público |
-| **[Lineage2](https://gsklukao.github.io/Lineage2/)** | Landing page de lançamento com contador regressivo com fuso explícito e conteúdo 100% configurável em um único arquivo, sem build | Público |
-| **Gestão centralizada de TI** | Plataforma multiempresa de service desk e ITAM: RBAC com validação server-side, isolamento por tenant com testes, chamados com histórico e diagnóstico de rede, MTTA e MTTR (versão alfa) | Privado |
-| **Hunter** | Metodologia e ferramental de pentest: escopo por allowlist, reconhecimento em ondas, evidência com SHA-256, achado convertido em issue com CWE e CVSS, CodeQL e secret scanning no CI | Privado |
-| **Pipeline de entrega FiveM** | Pull request, CI, verificação de proveniência, deploy por agente e rollback automatizado | Privado |
-| **Central de NPC persistente** | SaaS em Next.js e Supabase: contas, planos e créditos para NPC comandado fora do jogo, com Zod, RLS, testes em PGlite e CI | Privado |
-| **Loja e API** | Next.js e Supabase, com bloqueio de pagamento simulado em produção | Privado |
-| **Recursos FiveM em Lua** | Voz de NPC com áudio 3D e legendas, tela de carregamento, suporte com tópico automático no Discord, painel de status no Discord, relógio único do servidor e índice único de identidade do jogador (sem license ou IP expostos) | Privado |
-| **Monitoramento de integrações** | Bot operacional e monitor de saúde com alerta por mudança de estado (WhatsApp via Evolution API, Telegram e Shopee), sem segredos versionados | Privado |
+| **Infraestrutura e TI** | Gestão de Samba AD com auditoria encadeada por hash · service desk + ITAM multiempresa com isolamento por tenant · backup criptografado com restauração por partes | [ver](https://github.com/gsklukao/portfolio#infraestrutura-e-ti-corporativa) |
+| **Segurança** | Metodologia de pentest com allowlist e evidência SHA-256 · programas de segurança por alvo autorizado · entrega com proveniência e rollback automático | [ver](https://github.com/gsklukao/portfolio#segurança-da-informação) |
+| **Plataforma de jogos** | NPC persistente comandado fora do jogo (SaaS com RLS e créditos) · loja com API de entrega · vozes, identidade, suporte e status de um servidor em produção | [ver](https://github.com/gsklukao/portfolio#plataforma-de-jogos-fivem) |
+| **Produtos e automação** | Finanças pessoais com RLS · agente de IA no WhatsApp multiempresa · automação de afiliados com 166 testes · SaaS para academias em planejamento | [ver](https://github.com/gsklukao/portfolio#produtos-e-automação) |
+
+**Públicos:** [FiveM no Linux](https://github.com/gsklukao/fivem-linux) (guia reproduzível de servidor em produção, com CI e registro de laboratório) · [cuchi_computer](https://github.com/gsklukao/cuchi_computer) (fork mantido com hardening server-side, GPL-3.0) · [AiProspera](https://aiprospera.com.br/) (Next.js com CI, testes e CSP)
 
 <sub>Desenvolvimento assistido por IA, com definição de requisitos, aprovação das mudanças e operação sob minha responsabilidade.</sub>
 
