@@ -84,5 +84,3 @@ O bloqueio de pen drive depende de uma política criada no Windows. A ferramenta
 - 132 testes automáticos (71 do motor e 61 da janela e das regras), em um Debian 13, além de análise estática e busca por segredos.
 - Documentação de governança, implantação, permissões e segurança, além de um gerador de vídeos tutoriais com dados fictícios.
 - **Falta:** o relatório mensal de revisão de acessos, o envio da trilha para um servidor de registros externo e o painel de indicadores. A validação foi em servidor de testes, não no dia a dia de uma empresa.
-
-> **Precisa disso no dia a dia da sua empresa?** A gestão de TI, com chamados, equipamentos, acessos e rede, é com a [TECNO Ti](https://tecnoti.com/).

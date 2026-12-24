@@ -37,7 +37,7 @@ Serviços prestados pela [AiProspera](https://aiprospera.com.br/).
   <a href="projetos/soc.md"><img src="assets/soc.svg" width="49%" alt="SOC: monitoramento, correlação e tratamento de casos"></a>
   <a href="areas/seguranca.md"><img src="assets/appsec.svg" width="49%" alt="AppSec e DevSecOps: aplicação e esteira seguras, do código ao deploy"></a>
   <a href="areas/infraestrutura.md"><img src="assets/infraestrutura.svg" width="49%" alt="Infraestrutura e AD: domínio, acessos, Linux e auditoria"></a>
-  <a href="https://tecnoti.com/"><img src="assets/gestao-ti.svg" width="49%" alt="Gestão de TI: chamados, ativos e acessos com a TECNO Ti"></a>
+  <a href="projetos/service-desk.md"><img src="assets/gestao-ti.svg" width="49%" alt="Gestão de TI: chamados, ativos, SLA e indicadores"></a>
   <a href="https://aiprospera.com.br/programacao"><img src="assets/programacao.svg" width="49%" alt="Programação: sistemas e integrações sob demanda"></a>
   <a href="https://aiprospera.com.br/sites"><img src="assets/sites.svg" width="49%" alt="Sites: desenvolvimento seguro e testes automatizados"></a>
 </p>
@@ -95,7 +95,6 @@ Serviços prestados pela [AiProspera](https://aiprospera.com.br/).
 | No ar | O que é |
 | :--- | :--- |
 | **[AiProspera](https://aiprospera.com.br/)** | Aplicação Next.js com CI, testes automatizados e política de segurança de conteúdo |
-| **[TECNO Ti](https://tecnoti.com/)** | Site institucional de empresa de TI e segurança: React com pré-renderização estática de todas as rotas, CI, gitleaks e Semgrep |
 | **[AiProspera Financeiro](https://gsklukao.github.io/aiprospera-financeiro/)** | Landing page em React 19, TypeScript e Vite, com SEO por página e deploy por GitHub Actions ([código](https://github.com/gsklukao/aiprospera-financeiro)) |
 
 <img src="assets/t-fivem.svg" width="100%" alt="Também atendo: FiveM">

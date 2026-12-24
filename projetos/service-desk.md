@@ -72,5 +72,3 @@ O agente fala com a mesma plataforma que a equipe usa, mas com credencial própr
 - A integração contínua confere dependências, migrações em banco limpo, tipos, testes e build, tanto da plataforma quanto do agente.
 - O desenho parte de uma operação com mais de 15 empresas e 600 equipamentos. **Isso é meta de projeto, não uso atual.**
 - **Falta:** cumprir os critérios de qualidade para a primeira versão estável.
-
-> **Precisa disso no dia a dia da sua empresa?** A gestão de TI, com chamados, equipamentos, acessos e rede, é com a [TECNO Ti](https://tecnoti.com/).

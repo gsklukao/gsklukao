@@ -51,7 +51,7 @@ SERVICOS = {
         '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.500-1-8-4-8-9V6zM9 12l2 2 4-4"/>'),
     "infraestrutura": ('Infraestrutura e AD', ['Domínio, acessos, Linux', 'e auditoria'],
         '<path d="M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4"/>'),
-    "gestao-ti": ('Gestão de TI', ['Chamados, ativos e acessos', 'com a TECNO Ti'],
+    "gestao-ti": ('Gestão de TI', ['Chamados, ativos, SLA', 'e indicadores'],
         '<path d="M5 4h14v17H5zM9 2h6v4H9zM9 11h6M9 15h6"/>'),
     "programacao": ('Programação', ['Sistemas e integrações', 'sob demanda'],
         '<path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/>'),
