@@ -11,7 +11,7 @@ Profissional de tecnologia e segurança da informação. Atuo com **SOC, AppSec,
 
 Serviços prestados pela [AiProspera](https://aiprospera.com.br/).
 
-**62 repositórios** (6 públicos) · segurança, infraestrutura, gestão de TI, aplicações web, automações e plataforma de jogos. A maior parte do código é privada: os casos estão documentados na **[vitrine de projetos](https://github.com/gsklukao/portfolio)**.
+**62 repositórios** (5 públicos) · segurança, infraestrutura, gestão de TI, aplicações web, automações e plataforma de jogos. A maior parte do código é privada. Abaixo, clique em um projeto para ver o problema, a solução e o estágio real.
 
 <img src="assets/t-habilidades.svg" width="100%" alt="Competências">
 
@@ -34,10 +34,10 @@ Serviços prestados pela [AiProspera](https://aiprospera.com.br/).
 <img src="assets/t-faco.svg" width="100%" alt="Serviços">
 
 <p align="center">
-  <a href="https://aiprospera.com.br/seguranca"><img src="assets/soc.svg" width="49%" alt="SOC: monitoramento, correlação e tratamento de casos"></a>
-  <a href="https://aiprospera.com.br/seguranca"><img src="assets/appsec.svg" width="49%" alt="AppSec e DevSecOps: aplicação e esteira seguras, do código ao deploy"></a>
-  <a href="https://github.com/gsklukao/portfolio/blob/main/areas/infraestrutura.md"><img src="assets/infraestrutura.svg" width="49%" alt="Infraestrutura e AD: domínio, acessos, Linux e auditoria"></a>
-  <a href="https://github.com/gsklukao/portfolio/blob/main/projetos/service-desk.md"><img src="assets/gestao-ti.svg" width="49%" alt="Gestão de TI: chamados, ativos, SLA e indicadores"></a>
+  <a href="projetos/soc.md"><img src="assets/soc.svg" width="49%" alt="SOC: monitoramento, correlação e tratamento de casos"></a>
+  <a href="areas/seguranca.md"><img src="assets/appsec.svg" width="49%" alt="AppSec e DevSecOps: aplicação e esteira seguras, do código ao deploy"></a>
+  <a href="areas/infraestrutura.md"><img src="assets/infraestrutura.svg" width="49%" alt="Infraestrutura e AD: domínio, acessos, Linux e auditoria"></a>
+  <a href="projetos/service-desk.md"><img src="assets/gestao-ti.svg" width="49%" alt="Gestão de TI: chamados, ativos, SLA e indicadores"></a>
   <a href="https://aiprospera.com.br/programacao"><img src="assets/programacao.svg" width="49%" alt="Programação: sistemas e integrações sob demanda"></a>
   <a href="https://aiprospera.com.br/sites"><img src="assets/sites.svg" width="49%" alt="Sites: desenvolvimento seguro e testes automatizados"></a>
 </p>
@@ -69,16 +69,34 @@ Serviços prestados pela [AiProspera](https://aiprospera.com.br/).
 
 <img src="assets/t-trabalhos.svg" width="100%" alt="Projetos">
 
-| Projeto | Escopo técnico | Estágio |
-| :--- | :--- | :--- |
-| **Painel de SOC** | Painel único de segurança para vários clientes: leitura da plataforma de endpoint, integração com NOC, correlação de eventos em casos, regras por cliente, perfis de acesso e auditoria que o banco não deixa alterar. Next.js, PostgreSQL e Docker, com gitleaks e Semgrep no CI | Em validação |
-| **[Gestão do AD](https://github.com/gsklukao/portfolio/blob/main/projetos/gestao-ad.md)** | Do Debian limpo ao domínio Samba AD: admissão, mudança de setor e desligamento, permissão por setor, prestador com acesso por horas e trilha de auditoria que denuncia adulteração. Python, GTK 4 e Bash | Versão 2.1, validada em servidor de testes |
-| **[Service desk e ativos](https://github.com/gsklukao/portfolio/blob/main/projetos/service-desk.md)** | Plataforma multiempresa de chamados e ITAM: RBAC validado no servidor, isolamento por empresa com testes, SLA, MTTA e MTTR, e agente Windows em Go com fila sem internet | Alfa |
-| **[Hunter](https://github.com/gsklukao/portfolio/blob/main/projetos/metodo-pentest.md)** | Metodologia e ferramental de pentest: escopo por allowlist, reconhecimento em ondas, evidência com SHA-256 e achado convertido em issue com CWE e CVSS | Em uso |
-| **[Afiliados com IA](https://github.com/gsklukao/portfolio/blob/main/projetos/afiliados-ia.md)** | Coleta e qualificação de ofertas, textos com IA, distribuição no WhatsApp com limites de envio e alertas no Telegram | Em produção |
-| **[AiProspera](https://aiprospera.com.br/)** | Aplicação Next.js com CI, testes automatizados e política de segurança de conteúdo | No ar |
-| **[TECNO Ti](https://tecnoti.com/)** | Site institucional de empresa de TI e segurança: React com pré-renderização estática de todas as rotas, CI, gitleaks e Semgrep | No ar |
-| **[AiProspera Financeiro](https://gsklukao.github.io/aiprospera-financeiro/)** | Landing page em React 19, TypeScript e Vite, com SEO por página e deploy por GitHub Actions ([código](https://github.com/gsklukao/aiprospera-financeiro)) | No ar |
+<p align="center">
+<a href="projetos/gestao-ad.md"><img src="assets/card-gestao-ad.svg" width="49%" alt="Gestão do AD: Do Debian limpo ao domínio pronto, com auditoria que denuncia adulteração. Versão publicada"></a>
+<a href="projetos/soc.md"><img src="assets/card-soc.svg" width="49%" alt="Painel de SOC: Alertas de vários clientes viram casos com dono, em um lugar só. Protótipo em validação"></a>
+<a href="projetos/service-desk.md"><img src="assets/card-service-desk.svg" width="49%" alt="Service desk com agente Windows: Chamados, equipamentos e prazos de várias empresas, sem misturar os dados. Protótipo avançado"></a>
+<a href="projetos/afiliados-ia.md"><img src="assets/card-afiliados-ia.svg" width="49%" alt="Afiliados com IA: Encontra, qualifica, escreve e distribui ofertas, com a pessoa no controle. Em produção"></a>
+<a href="projetos/metodo-pentest.md"><img src="assets/card-metodo-pentest.svg" width="49%" alt="Método de pentest: Autorização, escopo fechado e prova de cada achado. Em uso"></a>
+<a href="projetos/agente-whatsapp.md"><img src="assets/card-agente-whatsapp.svg" width="49%" alt="Agente de vendas no WhatsApp: Conhece o catálogo e sabe quando chamar uma pessoa. Protótipo funcional"></a>
+</p>
+
+<details>
+<summary><b>O que cada estágio quer dizer</b></summary>
+
+| Estágio | Significado |
+| :--- | :--- |
+| Em produção | Está no ar e é usado de verdade |
+| Em uso | É método ou ferramenta de trabalho, aplicado no dia a dia |
+| Versão publicada | Foi validada em servidor de testes e liberada para instalar |
+| Em testes | Funciona em laboratório ou bancada e ainda não foi liberado |
+| Protótipo | O principal funciona, mas falta validar ou completar |
+| Planejamento | Está desenhado e documentado, sem produto publicado |
+
+</details>
+
+| No ar | O que é |
+| :--- | :--- |
+| **[AiProspera](https://aiprospera.com.br/)** | Aplicação Next.js com CI, testes automatizados e política de segurança de conteúdo |
+| **[TECNO Ti](https://tecnoti.com/)** | Site institucional de empresa de TI e segurança: React com pré-renderização estática de todas as rotas, CI, gitleaks e Semgrep |
+| **[AiProspera Financeiro](https://gsklukao.github.io/aiprospera-financeiro/)** | Landing page em React 19, TypeScript e Vite, com SEO por página e deploy por GitHub Actions ([código](https://github.com/gsklukao/aiprospera-financeiro)) |
 
 <img src="assets/t-fivem.svg" width="100%" alt="Também atendo: FiveM">
 
@@ -90,9 +108,14 @@ Frente à parte, com os mesmos controles de segurança e entrega: servidores, lo
   <a href="https://aiprospera.com.br/discord"><img src="assets/discord.svg" width="32%" alt="Discord: integração de logs e auditoria, com parceiro"></a>
 </p>
 
+<p align="center">
+  <a href="projetos/operacao-servidor-jogo.md"><img src="assets/card-operacao-servidor-jogo.svg" width="32%" alt="Operação de servidor de jogo: Um ambiente vivo, com mudanças diárias, revisadas e rastreáveis. Em produção"></a>
+  <a href="projetos/loja-entrega-jogo.md"><img src="assets/card-loja-entrega-jogo.svg" width="32%" alt="Loja com entrega no jogo: Pedido que não duplica e entrega que não se perde. No ar, sem pagamento real"></a>
+  <a href="projetos/personagem-persistente.md"><img src="assets/card-personagem-persistente.svg" width="32%" alt="Personagem persistente: Continua vivendo no mundo do jogo quando o jogador sai. Em testes"></a>
+</p>
+
 - **[FiveM no Linux](https://github.com/gsklukao/fivem-linux):** guia público de instalação, hardening e operação, com registro de erros e correções.
 - **[cuchi_computer](https://github.com/gsklukao/cuchi_computer):** fork público mantido, com hardening server-side e localização pt-BR (GPL-3.0).
-- **[Operação de servidor](https://github.com/gsklukao/portfolio/blob/main/projetos/operacao-servidor-jogo.md):** mudanças por pull request, CI, verificação de proveniência e rollback automatizado.
 
 <sub>Desenvolvimento assistido por IA, com definição de requisitos, aprovação das mudanças e operação sob minha responsabilidade.</sub>
 
@@ -103,6 +126,8 @@ Frente à parte, com os mesmos controles de segurança e entrega: servidores, lo
 <details>
 <summary>English</summary>
 
-Technology and information security professional working in **SOC, application security, DevSecOps, Active Directory management, infrastructure and secure development**: monitoring, vulnerability remediation, access control, automation and production operations. FiveM servers are a separate line of work. Services provided through AiProspera. Case studies: [portfolio](https://github.com/gsklukao/portfolio) (in Portuguese).
+Technology and information security professional working in **SOC, application security, DevSecOps, Active Directory management, infrastructure and secure development**: monitoring, vulnerability remediation, access control, automation and production operations. FiveM servers are a separate line of work. Services provided through AiProspera. Project pages above are in Portuguese.
 
 </details>
+
+<sub>Textos dos projetos sob [CC BY 4.0](LICENSE). Os sistemas descritos são privados. Veja a [política de segurança](SECURITY.md).</sub>
