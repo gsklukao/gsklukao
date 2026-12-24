@@ -1,4 +1,4 @@
-<a href="https://aiprospera.com.br/"><img src="assets/banner.svg" width="100%" alt="Lukas Gabriel, AiProspera: Segurança da Informação, SOC, AppSec, DevSecOps e infraestrutura."></a>
+<a href="https://aiprospera.com.br/"><img src="assets/banner.svg" width="100%" alt="Lukas Gabriel, AiProspera: segurança, infraestrutura, sistemas e automação."></a>
 
 <p align="center">
   <a href="https://aiprospera.com.br/contato"><img src="assets/b-whats.svg" width="23%" alt="Solicitar proposta"></a>
@@ -37,7 +37,7 @@ Serviços prestados pela [AiProspera](https://aiprospera.com.br/).
   <a href="projetos/soc.md"><img src="assets/soc.svg" width="49%" alt="SOC: monitoramento, correlação e tratamento de casos"></a>
   <a href="areas/seguranca.md"><img src="assets/appsec.svg" width="49%" alt="AppSec e DevSecOps: aplicação e esteira seguras, do código ao deploy"></a>
   <a href="areas/infraestrutura.md"><img src="assets/infraestrutura.svg" width="49%" alt="Infraestrutura e AD: domínio, acessos, Linux e auditoria"></a>
-  <a href="projetos/service-desk.md"><img src="assets/gestao-ti.svg" width="49%" alt="Gestão de TI: chamados, ativos, SLA e indicadores"></a>
+  <a href="https://tecnoti.com/"><img src="assets/gestao-ti.svg" width="49%" alt="Gestão de TI: chamados, ativos e acessos com a TECNO Ti"></a>
   <a href="https://aiprospera.com.br/programacao"><img src="assets/programacao.svg" width="49%" alt="Programação: sistemas e integrações sob demanda"></a>
   <a href="https://aiprospera.com.br/sites"><img src="assets/sites.svg" width="49%" alt="Sites: desenvolvimento seguro e testes automatizados"></a>
 </p>

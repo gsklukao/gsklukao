@@ -46,9 +46,9 @@ flowchart TB
   R --> B[(PostgreSQL)]:::n
   R --> L[Trilha de auditoria]:::n
   U -.->|link com código| C[Acompanhamento<br/>sem conta]:::n
-  classDef n fill:#111b20,stroke:#3a4d58,color:#e8f0f2
-  classDef v fill:#12312a,stroke:#3ddc97,color:#e8f0f2
-  classDef p fill:#0b1114,stroke:#8299a4,color:#a9bac2,stroke-dasharray:4 4
+  classDef n fill:#0b0d12,stroke:#8a90a0,color:#ffffff
+  classDef v fill:#1433e6,stroke:#8c9eff,color:#ffffff
+  classDef p fill:#0b0d12,stroke:#b9bec9,color:#dfe4ff,stroke-dasharray:4 4
 ```
 
 O agente fala com a mesma plataforma que a equipe usa, mas com credencial própria.
@@ -72,3 +72,5 @@ O agente fala com a mesma plataforma que a equipe usa, mas com credencial própr
 - A integração contínua confere dependências, migrações em banco limpo, tipos, testes e build, tanto da plataforma quanto do agente.
 - O desenho parte de uma operação com mais de 15 empresas e 600 equipamentos. **Isso é meta de projeto, não uso atual.**
 - **Falta:** cumprir os critérios de qualidade para a primeira versão estável.
+
+> **Precisa disso no dia a dia da sua empresa?** A gestão de TI, com chamados, equipamentos, acessos e rede, é com a [TECNO Ti](https://tecnoti.com/).

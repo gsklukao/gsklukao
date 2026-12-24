@@ -46,9 +46,9 @@ flowchart TB
   Q -->|não| J[Janela de<br/>manutenção]:::n --> S
   S -->|ajustes feitos no jogo| H[Histórico]:::n
   A -->|versão instalada| H
-  classDef n fill:#111b20,stroke:#3a4d58,color:#e8f0f2
-  classDef v fill:#12312a,stroke:#3ddc97,color:#e8f0f2
-  classDef p fill:#0b1114,stroke:#8299a4,color:#a9bac2,stroke-dasharray:4 4
+  classDef n fill:#0b0d12,stroke:#8a90a0,color:#ffffff
+  classDef v fill:#1433e6,stroke:#8c9eff,color:#ffffff
+  classDef p fill:#0b0d12,stroke:#b9bec9,color:#dfe4ff,stroke-dasharray:4 4
 ```
 
 Nada chega ao servidor sem passar pela verificação, e o que muda dentro do jogo volta para o histórico.

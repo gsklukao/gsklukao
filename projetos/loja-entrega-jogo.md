@@ -34,9 +34,9 @@ flowchart TB
   F -->|reserva exclusiva| K[Servidor do jogo]:::n
   K -->|confirma| F
   K --> I[Item no personagem]:::n
-  classDef n fill:#111b20,stroke:#3a4d58,color:#e8f0f2
-  classDef v fill:#12312a,stroke:#3ddc97,color:#e8f0f2
-  classDef p fill:#0b1114,stroke:#8299a4,color:#a9bac2,stroke-dasharray:4 4
+  classDef n fill:#0b0d12,stroke:#8a90a0,color:#ffffff
+  classDef v fill:#1433e6,stroke:#8c9eff,color:#ffffff
+  classDef p fill:#0b0d12,stroke:#b9bec9,color:#dfe4ff,stroke-dasharray:4 4
 ```
 
 A entrega só termina quando o jogo confirma. Tracejado é o que ainda falta.

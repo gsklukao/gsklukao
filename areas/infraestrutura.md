@@ -30,3 +30,5 @@ Guia que pode ser repetido do zero, com laboratório documentado.
 
 Passou por três gerações: no navegador, na nuvem e em servidor próprio. O que aprendemos nele virou o service desk.
 `React` `Express` `PostgreSQL` `Linux`
+
+> **Precisa disso no dia a dia da sua empresa?** A gestão de TI, com chamados, equipamentos, acessos e rede, é com a [TECNO Ti](https://tecnoti.com/).
