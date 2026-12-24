@@ -21,7 +21,7 @@ NEVOA = "#dfe4ff"  # apoio sobre azul
 CLAROS = ["#5f78ff", "#768bff", "#8c9eff", "#a3b1ff", "#bac5ff", "#d1d8ff", "#e8ecff", "#ffffff"]
 SANS = "'Segoe UI',-apple-system,BlinkMacSystemFont,'Noto Sans',Helvetica,Arial,sans-serif"
 NO_AR = {"Em produção", "Em uso"}
-CONTRIBUICOES = 3089  # um ponto do banner para cada uma, em 24/12/2026
+CONTRIBUICOES = 3097  # um ponto do banner para cada uma de 2026, até 24/12
 
 # arquivo: (sigla, título, linhas da descrição, estágio, tecnologias)
 PROJETOS = {
@@ -154,7 +154,7 @@ def banner():
         simbolo(76, 78, 27), titulo_em(116, 88, "AiProspera", 28, BRANCO),
         titulo_em(50, 262, "Lukas Gabriel", 82, BRANCO, 700),
         txt(54, 322, "Segurança, infraestrutura, sistemas e automação", 29, BRANCO, 600),
-        txt(54, 366, "Cada ponto é uma das 3.089 contribuições em 12 meses", 22, NEVOA)])
+        txt(54, 366, "Desenho feito de pontos, um por contribuição em 2026", 22, NEVOA)])
 
 
 def main():

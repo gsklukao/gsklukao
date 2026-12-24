@@ -11,7 +11,9 @@ Profissional de tecnologia e segurança da informação. Atuo com **SOC, AppSec,
 
 Serviços prestados pela [AiProspera](https://aiprospera.com.br/).
 
-**62 repositórios** (5 públicos) · segurança, infraestrutura, gestão de TI, aplicações web, automações e plataforma de jogos. A maior parte do código é privada. Abaixo, clique em um projeto para ver o problema, a solução e o estágio real.
+Segurança, infraestrutura, gestão de TI, aplicações web, automações e plataforma de jogos. A maior parte do código é privada. Abaixo, clique em um projeto para ver o problema, a solução e o estágio real.
+
+<img src="https://aiprospera.com.br/perfil/numeros" width="100%" alt="Números do GitHub: repositórios, verificação automática e contribuições por mês, atualizados toda semana">
 
 <img src="assets/t-habilidades.svg" width="100%" alt="Competências">
 
