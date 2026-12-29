@@ -1,4 +1,4 @@
-<a href="https://aiprospera.com.br/"><img src="assets/banner.svg" width="100%" alt="Lukas Gabriel, AiProspera: segurança, infraestrutura, sistemas e automação."></a>
+<a href="https://aiprospera.com.br/"><img src="assets/banner.svg" width="100%" alt="Lukas Gabriel, AíProspera: segurança, infraestrutura, sistemas e automação."></a>
 
 <p align="center">
   <a href="https://aiprospera.com.br/contato"><img src="assets/b-whats.svg" width="23%" alt="Solicitar proposta"></a>
@@ -9,7 +9,7 @@
 
 Profissional de tecnologia e segurança da informação. Atuo com **SOC, AppSec, DevSecOps, gestão de Active Directory, infraestrutura e desenvolvimento seguro**: do monitoramento e da correção de vulnerabilidades ao controle de acessos e à operação de ambientes em produção.
 
-Serviços prestados pela [AiProspera](https://aiprospera.com.br/).
+Serviços prestados pela [AíProspera](https://aiprospera.com.br/).
 
 Segurança, infraestrutura, gestão de TI, aplicações web, automações e plataforma de jogos. A maior parte do código é privada. Abaixo, clique em um projeto para ver o problema, a solução e o estágio real.
 
@@ -94,8 +94,8 @@ Segurança, infraestrutura, gestão de TI, aplicações web, automações e plat
 
 | No ar | O que é |
 | :--- | :--- |
-| **[AiProspera](https://aiprospera.com.br/)** | Aplicação Next.js com CI, testes automatizados e política de segurança de conteúdo |
-| **[AiProspera Financeiro](https://gsklukao.github.io/aiprospera-financeiro/)** | Landing page em React 19, TypeScript e Vite, com SEO por página e deploy por GitHub Actions ([código](https://github.com/gsklukao/aiprospera-financeiro)) |
+| **[AíProspera](https://aiprospera.com.br/)** | Aplicação Next.js com CI, testes automatizados e política de segurança de conteúdo |
+| **[AíProspera Financeiro](https://gsklukao.github.io/aiprospera-financeiro/)** | Landing page em React 19, TypeScript e Vite, com SEO por página e deploy por GitHub Actions ([código](https://github.com/gsklukao/aiprospera-financeiro)) |
 
 <img src="assets/t-fivem.svg" width="100%" alt="Também atendo: FiveM">
 
@@ -125,7 +125,7 @@ Frente à parte, com os mesmos controles de segurança e entrega: servidores, lo
 <details>
 <summary>English</summary>
 
-Technology and information security professional working in **SOC, application security, DevSecOps, Active Directory management, infrastructure and secure development**: monitoring, vulnerability remediation, access control, automation and production operations. FiveM servers are a separate line of work. Services provided through AiProspera. Project pages above are in Portuguese.
+Technology and information security professional working in **SOC, application security, DevSecOps, Active Directory management, infrastructure and secure development**: monitoring, vulnerability remediation, access control, automation and production operations. FiveM servers are a separate line of work. Services provided through AíProspera. Project pages above are in Portuguese.
 
 </details>
 

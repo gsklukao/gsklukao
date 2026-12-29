@@ -148,10 +148,10 @@ def etiqueta(x, y, s, esc=1.0):
 
 
 def banner():
-    frase = "Lukas Gabriel, AiProspera: segurança, infraestrutura, sistemas e automação"
+    frase = "Lukas Gabriel, AíProspera: segurança, infraestrutura, sistemas e automação"
     svg("banner", 1200, 420, frase, [
         f'<rect width="1200" height="420" fill="{AZUL}"/>', pontos(990, 218, 196),
-        simbolo(76, 78, 27), titulo_em(116, 88, "AiProspera", 28, BRANCO),
+        simbolo(76, 78, 27), titulo_em(116, 88, "AíProspera", 28, BRANCO),
         titulo_em(50, 262, "Lukas Gabriel", 82, BRANCO, 700),
         txt(54, 322, "Segurança, infraestrutura, sistemas e automação", 29, BRANCO, 600),
         txt(54, 366, "Desenho feito de pontos, um por contribuição em 2026", 22, NEVOA)])
